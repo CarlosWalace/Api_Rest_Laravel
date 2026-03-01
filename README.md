@@ -62,9 +62,6 @@ cd backend
 # Instale as dependências do PHP
 composer install
 
-# Copie o arquivo de ambiente
-cp .env.example .env
-
 # Gere a chave da aplicação
 php artisan key:generate
 
@@ -74,8 +71,11 @@ php artisan migrate
 # Inicie o servidor de desenvolvimento
 php artisan serve
 
+```
 
-🔜 Frontend (React) 
+### 🔜 Frontend (React) 
+
+```bash
 
 # Acesse a pasta do frontend
 cd frontend
@@ -85,3 +85,5 @@ npm install
 
 # Inicie o servidor de desenvolvimento
 npm run dev
+
+```
